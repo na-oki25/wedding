@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wedding Invitation | NAOKI & MAYU</title>
+  <meta name="description" content="NAOKIとMAYUの結婚式のご案内です。">
+  <meta name="theme-color" content="#f7f2ec">
+
+  <!-- LINE・SNS用プレビュー -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wedding Invitation | NAOKI & MAYU">
+  <meta property="og:description" content="2026年10月10日　結婚式のご案内">
+  <meta property="og:url" content="https://na-oki25.github.io/wedding/">
+  <meta property="og:image" content="https://na-oki25.github.io/wedding/ogp.png">
+  <meta property="og:image:secure_url" content="https://na-oki25.github.io/wedding/ogp.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NAOKI & MAYU Wedding Invitation">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wedding Invitation | NAOKI & MAYU">
+  <meta name="twitter:description" content="2026年10月10日　結婚式のご案内">
+  <meta name="twitter:image" content="https://na-oki25.github.io/wedding/ogp.png">
+
+  <style>
+    :root {
+      --bg: #f7f2ec;
+      --paper: rgba(255,255,255,.78);
+      --text: #2f2a26;
+      --muted: #756a60;
+      --accent: #826c56;
+      --line: rgba(130,108,86,.38);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 18% 10%, rgba(255,255,255,.95), transparent 34%),
+        radial-gradient(circle at 84% 90%, rgba(220,206,191,.45), transparent 34%),
+        var(--bg);
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho",
+                   "Noto Serif JP", Georgia, serif;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+    }
+
+    .card {
+      position: relative;
+      width: min(680px, 100%);
+      padding: 68px 34px 56px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: 0 24px 60px rgba(70, 55, 42, .10);
+      overflow: hidden;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    .card::before,
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+    }
+
+    .card::before { top: -92px; left: -82px; }
+    .card::after  { right: -88px; bottom: -98px; }
+
+    .eyebrow {
+      margin: 0 0 28px;
+      color: var(--accent);
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      letter-spacing: .32em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(36px, 8vw, 62px);
+      line-height: 1.12;
+      font-weight: 500;
+      letter-spacing: .05em;
+    }
+
+    .amp {
+      display: inline-block;
+      margin: 0 .12em;
+      color: var(--accent);
+      font-size: .72em;
+      font-style: italic;
+    }
+
+    .rule {
+      width: 92px;
+      height: 1px;
+      margin: 30px auto;
+      background: var(--accent);
+      opacity: .7;
+    }
+
+    .date {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+      letter-spacing: .18em;
+      color: var(--muted);
+    }
+
+    .message {
+      max-width: 470px;
+      margin: 34px auto 38px;
+      font-size: 15px;
+      line-height: 2;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 230px;
+      min-height: 54px;
+      padding: 14px 28px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      letter-spacing: .12em;
+      transition: transform .18s ease, opacity .18s ease;
+      box-shadow: 0 10px 24px rgba(86, 66, 49, .18);
+    }
+
+    .button:hover { transform: translateY(-2px); opacity: .94; }
+    .button:active { transform: translateY(0); }
+
+    .note {
+      margin: 18px 0 0;
+      font-size: 12px;
+      color: #95887c;
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 56px 24px 48px; }
+      .message { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">WEDDING INVITATION</p>
+
+    <h1>
+      NAOKI <span class="amp">&</span> MAYU
+    </h1>
+
+    <div class="rule" aria-hidden="true"></div>
+
+    <p class="date">OCTOBER 10, 2026</p>
+
+    <p class="message">
+      このたび、私たちは結婚式を挙げることとなりました。<br>
+      日頃お世話になっている皆さまと<br>
+      大切な一日を過ごせましたら幸いです。<br>
+      下のボタンよりWeb招待状をご覧ください。
+    </p>
+
+    <a class="button"
+       href="https://www.nicosite.jp/invitation/KV5awUUeYk4JGtSBvG7z"
+       rel="noopener">
+      招待状を見る
+    </a>
+
+    <p class="note">ボタンを押すとWeb招待状へ移動します</p>
+  </main>
+</body>
+</html>
